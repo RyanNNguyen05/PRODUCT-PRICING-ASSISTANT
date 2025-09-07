@@ -1,0 +1,17 @@
+let productName = "Poker Chips"
+let costPerUnit = 6.50;
+let basePrice = 25;
+let discountRate = 0.15;
+let salesTaxRate = 0.07;
+let fixedMonthlyCosts = 3200;
+let discountedPrice = basePrice * (1 - discountRate)
+let finalPriceWithTax = discountedPrice * (1 + salesTaxRate)
+let profitPerUnit = finalPriceWithTax - costPerUnit
+let breakEvenUnits = Math.ceil(fixedMonthlyCosts / profitPerUnit)
+let isProfitablePerUnit = profitPerUnit > 0
+console.log("Product name:", productName)
+console.log("Discounted price", discountedPrice)
+console.log("Final price with tax", finalPriceWithTax)
+console.log("Profit per unit", profitPerUnit)
+console.log("Break-even units", breakEvenUnits)
+console.log("Per-unit profitability", isProfitablePerUnit)
